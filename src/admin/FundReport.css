@@ -1,0 +1,391 @@
+.fund-report-page {
+  width: 100%;
+  padding: 24px;
+  color: #f1f5f9;
+}
+
+.fund-report-page .page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.fund-report-page .page-header h2 {
+  margin: 0 0 7px;
+  color: #f8fafc;
+  font-size: 25px;
+  font-weight: 750;
+}
+
+.fund-report-page .page-header p {
+  margin: 0;
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+.fund-report-export {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 12px 18px;
+  background: #f59e0b;
+  color: #111827;
+  border: none;
+  border-radius: 9px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.fund-report-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 17px;
+  margin-bottom: 23px;
+}
+
+.fund-report-stat {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
+  padding: 21px;
+  background: #111c2d;
+  border: 1px solid #26364d;
+  border-radius: 13px;
+}
+
+.fund-report-stat-icon {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+}
+
+.fund-report-stat-icon.total {
+  color: #60a5fa;
+  background: rgba(59, 130, 246, 0.13);
+}
+
+.fund-report-stat-icon.credit {
+  color: #4ade80;
+  background: rgba(34, 197, 94, 0.13);
+}
+
+.fund-report-stat-icon.debit {
+  color: #f87171;
+  background: rgba(239, 68, 68, 0.13);
+}
+
+.fund-report-stat-icon.retopup {
+  color: #fbbf24;
+  background: rgba(245, 158, 11, 0.13);
+}
+
+.fund-report-stat span {
+  display: block;
+  color: #94a3b8;
+  font-size: 12px;
+  margin-bottom: 7px;
+}
+
+.fund-report-stat h3 {
+  margin: 0;
+  color: #f8fafc;
+  font-size: 19px;
+  overflow-wrap: anywhere;
+}
+
+.fund-report-filter-card,
+.fund-report-table-card {
+  padding: 22px;
+  margin-bottom: 23px;
+  background: #111c2d;
+  border: 1px solid #26364d;
+  border-radius: 14px;
+}
+
+.fund-report-filter-heading,
+.fund-report-table-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 19px;
+}
+
+.fund-report-filter-heading > div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #fbbf24;
+}
+
+.fund-report-filter-heading h3,
+.fund-report-table-heading h3 {
+  margin: 0;
+  color: #f8fafc;
+  font-size: 16px;
+}
+
+.fund-report-filter-heading button {
+  background: transparent;
+  border: none;
+  color: #fbbf24;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.fund-report-filters {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 12px;
+}
+
+.fund-report-search,
+.fund-report-date {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.fund-report-search > svg,
+.fund-report-date > svg {
+  position: absolute;
+  left: 12px;
+  color: #fbbf24;
+  pointer-events: none;
+}
+
+.fund-report-search input,
+.fund-report-date input,
+.fund-report-filters select {
+  width: 100%;
+  min-width: 0;
+  height: 44px;
+  padding: 0 12px 0 39px;
+  color: #f8fafc;
+  background: #0b1422;
+  border: 1px solid #34445c;
+  border-radius: 9px;
+  outline: none;
+  font-size: 12px;
+}
+
+.fund-report-filters select {
+  padding-left: 12px;
+  cursor: pointer;
+}
+
+.fund-report-search input:focus,
+.fund-report-date input:focus,
+.fund-report-filters select:focus {
+  border-color: #f59e0b;
+}
+
+.fund-report-filters input::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+  filter: invert(1);
+}
+
+.fund-report-table-heading {
+  align-items: center;
+}
+
+.fund-report-table-heading p {
+  margin: 6px 0 0;
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+.fund-report-table-heading button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 15px;
+  background: #1d3047;
+  border: 1px solid #34445c;
+  border-radius: 8px;
+  color: #fbbf24;
+  cursor: pointer;
+}
+
+.fund-report-table-heading button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.fund-report-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.fund-report-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 760px;
+}
+
+.fund-report-table th {
+  padding: 15px 13px;
+  text-align: left;
+  color: #94a3b8;
+  background: #0b1422;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.fund-report-table td {
+  padding: 16px 13px;
+  border-bottom: 1px solid #26364d;
+  font-size: 12px;
+}
+
+.fund-report-table tbody tr:hover {
+  background: rgba(255, 255, 255, 0.025);
+}
+
+.fund-report-member strong {
+  display: block;
+  color: #f8fafc;
+  font-size: 13px;
+  margin-bottom: 5px;
+}
+
+.fund-report-member span {
+  color: #fbbf24;
+  font-size: 11px;
+}
+
+.fund-report-type {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.fund-report-type.credit {
+  color: #4ade80;
+  background: rgba(34, 197, 94, 0.12);
+}
+
+.fund-report-type.debit {
+  color: #f87171;
+  background: rgba(239, 68, 68, 0.12);
+}
+
+.fund-report-type.retopup {
+  color: #fbbf24;
+  background: rgba(245, 158, 11, 0.12);
+}
+
+.fund-report-description {
+  color: #cbd5e1;
+  overflow-wrap: anywhere;
+}
+
+.fund-report-amount {
+  white-space: nowrap;
+  font-size: 12px;
+}
+
+.fund-report-amount.credit {
+  color: #4ade80;
+}
+
+.fund-report-amount.debit {
+  color: #f87171;
+}
+
+.fund-report-date-text {
+  color: #94a3b8;
+  white-space: nowrap;
+  font-size: 11px;
+}
+
+.fund-report-empty {
+  padding: 40px !important;
+  text-align: center;
+  color: #94a3b8;
+}
+
+.fund-report-footer {
+  padding-top: 17px;
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+.fund-report-error {
+  padding: 13px 16px;
+  margin-bottom: 20px;
+  color: #f87171;
+  background: rgba(239, 68, 68, 0.1);
+  border: 1px solid rgba(239, 68, 68, 0.25);
+  border-radius: 9px;
+  font-size: 13px;
+}
+
+.fund-report-spin {
+  animation: fund-report-rotate 1s linear infinite;
+}
+
+@keyframes fund-report-rotate {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 1100px) {
+  .fund-report-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .fund-report-filters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .fund-report-page {
+    padding: 13px;
+  }
+
+  .fund-report-page .page-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .fund-report-export {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .fund-report-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .fund-report-filters {
+    grid-template-columns: 1fr;
+  }
+
+  .fund-report-filter-card,
+  .fund-report-table-card {
+    padding: 15px;
+  }
+
+  .fund-report-filter-heading,
+  .fund-report-table-heading {
+    align-items: flex-start;
+  }
+
+  .fund-report-stat h3 {
+    font-size: 18px;
+  }
+}

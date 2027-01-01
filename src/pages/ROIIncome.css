@@ -1,0 +1,348 @@
+.roi-income-page {
+  color: #f1f5f9;
+  padding-bottom: 30px;
+}
+
+.roi-income-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+.roi-eyebrow {
+  color: #f5b942;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.roi-income-header h1 {
+  margin: 7px 0;
+  font-size: 27px;
+  font-weight: 800;
+}
+
+.roi-income-header p {
+  margin: 0;
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.roi-refresh-btn {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 11px 17px;
+  border: 1px solid #9b701f;
+  border-radius: 9px;
+  background: #f5b942;
+  color: #172033;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.roi-refresh-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.roi-info-banner {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px;
+  margin-bottom: 22px;
+  border: 1px solid #59451d;
+  border-radius: 13px;
+  background: linear-gradient(110deg, #292316, #191d27);
+}
+
+.roi-info-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: #f5b942;
+  color: #172033;
+}
+
+.roi-info-banner h3 {
+  margin: 0 0 6px;
+  color: #f5c45f;
+  font-size: 16px;
+}
+
+.roi-info-banner p {
+  margin: 0;
+  color: #b8c0ce;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.roi-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.roi-stat-card {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  min-width: 0;
+  padding: 20px 16px;
+  border: 1px solid #293449;
+  border-radius: 13px;
+  background: #151d2b;
+}
+
+.roi-stat-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 43px;
+  height: 43px;
+  border-radius: 11px;
+}
+
+.roi-stat-icon.gold {
+  background: #49371a;
+  color: #f5b942;
+}
+
+.roi-stat-icon.green {
+  background: #153b32;
+  color: #34d399;
+}
+
+.roi-stat-icon.blue {
+  background: #1b3552;
+  color: #60a5fa;
+}
+
+.roi-stat-icon.purple {
+  background: #39264f;
+  color: #c084fc;
+}
+
+.roi-stat-card span {
+  display: block;
+  margin-bottom: 7px;
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+.roi-stat-card h2 {
+  margin: 0;
+  color: #f8fafc;
+  font-size: 19px;
+  font-weight: 800;
+  overflow-wrap: anywhere;
+}
+
+.roi-history-card {
+  overflow: hidden;
+  border: 1px solid #293449;
+  border-radius: 14px;
+  background: #151d2b;
+}
+
+.roi-history-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 21px;
+  border-bottom: 1px solid #293449;
+}
+
+.roi-history-heading h2 {
+  margin: 0 0 6px;
+  font-size: 17px;
+}
+
+.roi-history-heading p {
+  margin: 0;
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+.roi-record-count {
+  padding: 7px 11px;
+  border: 1px solid #59451d;
+  border-radius: 20px;
+  background: #302718;
+  color: #f5c45f;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.roi-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.roi-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 850px;
+}
+
+.roi-table th {
+  padding: 15px 17px;
+  background: #1c2738;
+  color: #aab6c8;
+  text-align: left;
+  font-size: 11px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.roi-table td {
+  padding: 16px 17px;
+  border-bottom: 1px solid #293449;
+  color: #d7deea;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.roi-table tbody tr:hover {
+  background: #1b2637;
+}
+
+.roi-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.roi-investment-id {
+  color: #94a3b8;
+  font-family: monospace;
+}
+
+.roi-day-badge {
+  display: inline-block;
+  padding: 5px 9px;
+  border-radius: 7px;
+  background: #26364b;
+  color: #93c5fd;
+  font-weight: 700;
+}
+
+.roi-income-amount {
+  color: #34d399 !important;
+  font-weight: 800;
+}
+
+.roi-status {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 800;
+  text-transform: capitalize;
+}
+
+.roi-status.credited {
+  background: #153b32;
+  color: #34d399;
+}
+
+.roi-status.reversed {
+  background: #482323;
+  color: #f87171;
+}
+
+.roi-loading,
+.roi-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 65px 20px;
+  color: #94a3b8;
+  text-align: center;
+}
+
+.roi-empty svg {
+  margin-bottom: 14px;
+  color: #f5b942;
+}
+
+.roi-empty h3 {
+  margin: 0 0 8px;
+  color: #e2e8f0;
+}
+
+.roi-empty p {
+  max-width: 340px;
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.roi-error {
+  padding: 35px 20px;
+  color: #f87171;
+  text-align: center;
+}
+
+.roi-error button {
+  display: block;
+  margin: 15px auto 0;
+  padding: 9px 16px;
+  border: none;
+  border-radius: 7px;
+  background: #f5b942;
+  color: #172033;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.roi-spin {
+  animation: roi-spin-animation 1s linear infinite;
+}
+
+@keyframes roi-spin-animation {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 1100px) {
+  .roi-stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .roi-income-header {
+    align-items: flex-start;
+  }
+
+  .roi-income-header h1 {
+    font-size: 23px;
+  }
+
+  .roi-refresh-btn {
+    padding: 9px 11px;
+    font-size: 11px;
+  }
+
+  .roi-stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .roi-info-banner {
+    align-items: flex-start;
+    padding: 15px;
+  }
+
+  .roi-history-heading {
+    padding: 16px;
+  }
+}

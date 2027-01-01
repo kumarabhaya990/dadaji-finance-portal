@@ -1,0 +1,613 @@
+/* ========================================
+   INVESTMENT PAGE
+   PREMIUM NAVY + GOLD THEME
+======================================== */
+
+.investment-page {
+  padding-bottom: 30px;
+  color: #e2e8f0;
+}
+
+/* HEADER */
+
+.investment-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 22px 24px;
+  margin-bottom: 23px;
+  background: #172544;
+  border: 1px solid #293b60;
+  border-radius: 14px;
+}
+
+.investment-heading-left {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.investment-heading-icon {
+  width: 53px;
+  height: 53px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  background: #293d62;
+  color: #ffc247;
+}
+
+.investment-eyebrow {
+  display: block;
+  margin-bottom: 5px;
+  color: #ffc247;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.investment-header h2 {
+  margin: 0;
+  color: #ffffff;
+  font-size: 23px;
+  font-weight: 800;
+}
+
+.investment-header p {
+  margin: 5px 0 0;
+  color: #a6b5ce;
+  font-size: 12px;
+}
+
+.investment-refresh {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 16px;
+  border: none;
+  border-radius: 8px;
+  background: #f0b83f;
+  color: #172033;
+  font-size: 12px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.investment-refresh:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ALERTS */
+
+.investment-alert {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 16px;
+  margin-bottom: 18px;
+  border-radius: 9px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.investment-alert button {
+  margin-left: auto;
+  border: none;
+  background: transparent;
+  color: inherit;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.investment-alert.success {
+  background: #123b32;
+  border: 1px solid #17634c;
+  color: #86efac;
+}
+
+.investment-alert.error {
+  background: #43232d;
+  border: 1px solid #7f3545;
+  color: #fca5a5;
+}
+
+/* STATISTICS */
+
+.investment-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 17px;
+  margin-bottom: 23px;
+}
+
+.investment-stat-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 22px;
+  background: #172544;
+  border: 1px solid #293b60;
+  border-radius: 13px;
+  transition: 0.2s ease;
+}
+
+.investment-stat-card:hover {
+  border-color: #b9872c;
+  transform: translateY(-2px);
+}
+
+.investment-stat-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 49px;
+  height: 49px;
+  flex-shrink: 0;
+  border-radius: 12px;
+}
+
+.investment-stat-icon.wallet {
+  background: #1e3a68;
+  color: #93c5fd;
+}
+
+.investment-stat-icon.active {
+  background: #164a3b;
+  color: #86efac;
+}
+
+.investment-stat-icon.total {
+  background: #49371c;
+  color: #ffc247;
+}
+
+.investment-stat-card p {
+  margin: 0 0 6px;
+  color: #a6b5ce;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.investment-stat-card h3 {
+  margin: 0;
+  color: #ffffff;
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.investment-stat-card span {
+  display: block;
+  margin-top: 5px;
+  color: #8193b2;
+  font-size: 10px;
+}
+
+/* CONTENT */
+
+.investment-content {
+  padding: 23px;
+  margin-bottom: 22px;
+  background: #172544;
+  border: 1px solid #293b60;
+  border-radius: 14px;
+}
+
+.investment-section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.investment-section-header h3 {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 0;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.investment-section-header h3 svg {
+  color: #ffc247;
+}
+
+.investment-section-header p {
+  margin: 7px 0 0;
+  color: #94a6c2;
+  font-size: 11px;
+}
+
+.investment-minimum,
+.investment-count {
+  padding: 8px 12px;
+  border-radius: 7px;
+  background: #293d5d;
+  color: #ffc247;
+  font-size: 10px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+/* FORM */
+
+.investment-form {
+  max-width: 650px;
+}
+
+.investment-form-info {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 17px;
+  margin-bottom: 23px;
+  border: 1px solid #3c5070;
+  border-radius: 10px;
+  background: #101c35;
+}
+
+.investment-form-icon {
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  background: #293d62;
+  color: #ffc247;
+}
+
+.investment-form-info span {
+  display: block;
+  margin-bottom: 5px;
+  color: #94a6c2;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.7px;
+}
+
+.investment-form-info h2 {
+  margin: 0;
+  color: #ffffff;
+  font-size: 22px;
+}
+
+.investment-label {
+  display: block;
+  margin-bottom: 9px;
+  color: #dbe4f1;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.investment-input-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 14px;
+  border: 1px solid #405475;
+  border-radius: 9px;
+  background: #101c35;
+}
+
+.investment-input-wrapper:focus-within {
+  border-color: #f0b83f;
+  box-shadow: 0 0 0 3px rgba(240, 184, 63, 0.1);
+}
+
+.investment-input-wrapper > span {
+  color: #ffc247;
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.investment-input-wrapper input {
+  width: 100%;
+  height: 48px;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #ffffff;
+  font-size: 14px;
+}
+
+.investment-input-wrapper input::placeholder {
+  color: #8193b2;
+}
+
+.investment-quick-amounts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-top: 12px;
+}
+
+.investment-quick-amounts button {
+  padding: 8px 13px;
+  border: 1px solid #405475;
+  border-radius: 7px;
+  background: #263858;
+  color: #dbe4f1;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.investment-quick-amounts button:hover:not(:disabled) {
+  background: #49371c;
+  border-color: #d49c36;
+  color: #ffc247;
+}
+
+.investment-quick-amounts button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* RULES */
+
+.investment-rules {
+  display: grid;
+  gap: 11px;
+  padding: 16px;
+  margin-top: 21px;
+  border-radius: 9px;
+  background: #101c35;
+}
+
+.investment-rules div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #bdcbe0;
+  font-size: 11px;
+}
+
+.investment-rules svg {
+  color: #ffc247;
+  flex-shrink: 0;
+}
+
+/* ACTIVATE BUTTON */
+
+.investment-activate-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  width: 100%;
+  min-height: 48px;
+  margin-top: 19px;
+  border: none;
+  border-radius: 9px;
+  background: #f0b83f;
+  color: #172033;
+  font-size: 13px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.investment-activate-button:hover:not(:disabled) {
+  background: #ffc95c;
+  transform: translateY(-1px);
+}
+
+.investment-activate-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.investment-disclaimer {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+  margin: 14px 0 0;
+  color: #94a6c2;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.investment-disclaimer svg {
+  flex-shrink: 0;
+  color: #ffc247;
+}
+
+/* HISTORY TABLE */
+
+.investment-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid #354969;
+  border-radius: 9px;
+}
+
+.investment-table {
+  width: 100%;
+  min-width: 850px;
+  border-collapse: collapse;
+}
+
+.investment-table th {
+  padding: 14px;
+  background: #223555;
+  color: #ffc247;
+  text-align: left;
+  font-size: 10px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.investment-table td {
+  padding: 15px 14px;
+  border-bottom: 1px solid #293b60;
+  color: #cbd5e1;
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.investment-table tbody tr:hover td {
+  background: #213454;
+}
+
+.investment-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.investment-id {
+  color: #94a6c2;
+  font-family: monospace;
+  font-weight: 700;
+}
+
+.investment-amount {
+  color: #ffffff;
+  font-size: 12px;
+}
+
+.investment-date {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.investment-date svg {
+  color: #ffc247;
+}
+
+.investment-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 9px;
+  border-radius: 20px;
+  font-size: 9px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.investment-status i {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.investment-status.active {
+  background: #164a3b;
+  color: #86efac;
+}
+
+.investment-status.completed {
+  background: #263858;
+  color: #93c5fd;
+}
+
+.investment-status.cancelled {
+  background: #43232d;
+  color: #fca5a5;
+}
+
+/* EMPTY AND LOADING */
+
+.investment-empty,
+.investment-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 180px;
+  gap: 10px;
+  text-align: center;
+  color: #ffc247;
+}
+
+.investment-empty h3 {
+  margin: 0;
+  color: #ffffff;
+  font-size: 15px;
+}
+
+.investment-empty p,
+.investment-loading p {
+  margin: 0;
+  color: #94a6c2;
+  font-size: 11px;
+}
+
+/* FOOTER */
+
+.investment-footer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #94a6c2;
+  font-size: 10px;
+}
+
+.investment-footer svg {
+  color: #ffc247;
+}
+
+/* ANIMATION */
+
+.investment-spin {
+  animation: investmentSpin 1s linear infinite;
+}
+
+@keyframes investmentSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+  .investment-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .investment-stat-card:last-child {
+    grid-column: span 2;
+  }
+}
+
+@media (max-width: 700px) {
+  .investment-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .investment-refresh {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .investment-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .investment-stat-card:last-child {
+    grid-column: auto;
+  }
+
+  .investment-content {
+    padding: 16px;
+  }
+
+  .investment-section-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .investment-minimum,
+  .investment-count {
+    align-self: flex-start;
+  }
+}

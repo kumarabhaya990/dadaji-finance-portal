@@ -1,0 +1,363 @@
+/* =====================================
+   INVESTMENT MANAGEMENT ADMIN
+===================================== */
+
+.investment-admin-page {
+  padding: 25px;
+  padding-bottom: 35px;
+  color: #e5e7eb;
+}
+
+/* HEADER */
+
+.investment-admin-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.investment-admin-header h2 {
+  font-size: 25px;
+  color: #ffffff;
+  margin-bottom: 7px;
+}
+
+.investment-admin-header p {
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.investment-refresh-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #f59e0b;
+  color: #111827;
+  border: none;
+  padding: 11px 17px;
+  border-radius: 9px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.investment-refresh-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* STATISTICS */
+
+.investment-admin-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 17px;
+  margin-bottom: 25px;
+}
+
+.investment-stat-card {
+  background: #111827;
+  border: 1px solid #263449;
+  border-radius: 13px;
+  padding: 21px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  min-width: 0;
+}
+
+.investment-stat-icon {
+  width: 49px;
+  height: 49px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.investment-stat-icon.purple {
+  background: rgba(168, 85, 247, 0.15);
+  color: #c084fc;
+}
+
+.investment-stat-icon.orange {
+  background: rgba(245, 158, 11, 0.15);
+  color: #fbbf24;
+}
+
+.investment-stat-icon.green {
+  background: rgba(34, 197, 94, 0.15);
+  color: #4ade80;
+}
+
+.investment-stat-icon.blue {
+  background: rgba(59, 130, 246, 0.15);
+  color: #60a5fa;
+}
+
+.investment-stat-card p {
+  color: #94a3b8;
+  font-size: 12px;
+  margin-bottom: 8px;
+}
+
+.investment-stat-card h3 {
+  color: #ffffff;
+  font-size: 21px;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+/* TOOLBAR */
+
+.investment-admin-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 18px;
+}
+
+.investment-search-box {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #111827;
+  border: 1px solid #263449;
+  border-radius: 9px;
+  padding: 0 14px;
+  color: #94a3b8;
+  min-width: 0;
+}
+
+.investment-search-box input {
+  width: 100%;
+  height: 45px;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #ffffff;
+  font-size: 13px;
+}
+
+.investment-search-box input::placeholder {
+  color: #64748b;
+}
+
+.investment-status-filter {
+  height: 45px;
+  min-width: 160px;
+  padding: 0 12px;
+  background: #111827;
+  border: 1px solid #263449;
+  border-radius: 9px;
+  color: #e5e7eb;
+  outline: none;
+}
+
+/* TABLE CARD */
+
+.investment-admin-table-card {
+  background: #111827;
+  border: 1px solid #263449;
+  border-radius: 13px;
+  overflow: hidden;
+}
+
+.investment-table-heading {
+  padding: 21px;
+  border-bottom: 1px solid #263449;
+}
+
+.investment-table-heading h3 {
+  font-size: 17px;
+  color: #ffffff;
+  margin-bottom: 6px;
+}
+
+.investment-table-heading p {
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+/* TABLE */
+
+.investment-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.investment-admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 950px;
+}
+
+.investment-admin-table th {
+  text-align: left;
+  padding: 15px;
+  color: #94a3b8;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  background: #172235;
+  white-space: nowrap;
+}
+
+.investment-admin-table td {
+  padding: 16px 15px;
+  border-bottom: 1px solid #263449;
+  color: #dbeafe;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.investment-admin-table tbody tr:hover {
+  background: #172235;
+}
+
+.investment-admin-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* MEMBER */
+
+.investment-member-info {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.investment-member-info strong {
+  color: #ffffff;
+  font-size: 13px;
+}
+
+.investment-member-info span {
+  color: #94a3b8;
+  font-size: 11px;
+}
+
+.investment-id {
+  color: #fbbf24;
+  font-size: 12px;
+  font-family: monospace;
+}
+
+.investment-amount {
+  color: #4ade80 !important;
+  font-weight: 700;
+}
+
+.investment-date {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #cbd5e1;
+}
+
+.investment-duration {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #cbd5e1;
+}
+
+/* STATUS */
+
+.investment-status {
+  display: inline-block;
+  padding: 6px 11px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: capitalize;
+}
+
+.investment-status.active {
+  color: #4ade80;
+  background: rgba(34, 197, 94, 0.13);
+}
+
+.investment-status.completed {
+  color: #60a5fa;
+  background: rgba(59, 130, 246, 0.13);
+}
+
+.investment-status.cancelled {
+  color: #f87171;
+  background: rgba(239, 68, 68, 0.13);
+}
+
+/* EMPTY STATE */
+
+.investment-empty {
+  text-align: center !important;
+  padding: 55px 20px !important;
+  color: #94a3b8 !important;
+}
+
+.investment-empty svg {
+  margin: 0 auto 12px;
+  color: #64748b;
+}
+
+.investment-empty h3 {
+  color: #e5e7eb;
+  margin-bottom: 7px;
+}
+
+.investment-empty p {
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+/* FOOTER */
+
+.investment-admin-footer {
+  text-align: center;
+  color: #64748b;
+  font-size: 11px;
+  margin-top: 25px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1100px) {
+  .investment-admin-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .investment-admin-page {
+    padding: 15px;
+  }
+
+  .investment-admin-header {
+    align-items: flex-start;
+  }
+
+  .investment-admin-header h2 {
+    font-size: 20px;
+  }
+
+  .investment-admin-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .investment-admin-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .investment-status-filter {
+    width: 100%;
+  }
+
+  .investment-search-box {
+    width: 100%;
+  }
+}

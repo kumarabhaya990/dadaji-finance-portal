@@ -1,0 +1,346 @@
+/* ================================
+   MY TEAM - PREMIUM DESIGN
+================================ */
+
+.my-team-page {
+  color: #e5e7eb;
+}
+
+/* Header */
+
+.my-team-page .welcome-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+}
+
+.my-team-page .welcome-section h1 {
+  color: #f8fafc;
+  font-size: 27px;
+  font-weight: 700;
+  margin-bottom: 7px;
+}
+
+.my-team-page .welcome-section p {
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+/* Refresh */
+
+.my-team-page .team-refresh-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 11px 18px;
+  border: 1px solid #d69a35;
+  border-radius: 9px;
+  background: linear-gradient(135deg, #e5ae48, #c88924);
+  color: #111827;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.my-team-page .team-refresh-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 18px rgba(214, 154, 53, 0.2);
+}
+
+/* Stats */
+
+.my-team-page .stats-grid {
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.my-team-page .stat-card {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(214, 154, 53, 0.15);
+  border-radius: 14px;
+  background: linear-gradient(145deg, #172235, #101827);
+  padding: 23px;
+  transition: 0.25s;
+}
+
+.my-team-page .stat-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(214, 154, 53, 0.45);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.my-team-page .stat-info p {
+  color: #aab5c5;
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+.my-team-page .stat-info h2 {
+  color: #f5bd55;
+  font-size: 30px;
+  font-weight: 750;
+  margin-bottom: 8px;
+}
+
+.my-team-page .stat-info span {
+  color: #8492a6;
+  font-size: 12px;
+}
+
+.my-team-page .stat-card > svg {
+  color: #e5ae48;
+  opacity: 0.85;
+}
+
+/* Cards */
+
+.my-team-page .content-card {
+  background: #121d2d;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 15px;
+  padding: 23px;
+  margin-bottom: 24px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+.my-team-page .section-heading {
+  margin-bottom: 22px;
+}
+
+.my-team-page .section-heading h2 {
+  color: #f1f5f9;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+/* Filters */
+
+.my-team-page .report-filters {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  flex-wrap: wrap;
+  margin-bottom: 22px;
+}
+
+.my-team-page .search-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+  min-width: 220px;
+  height: 44px;
+  padding: 0 14px;
+  border: 1px solid #2b3b52;
+  border-radius: 9px;
+  background: #0c1625;
+  color: #d69a35;
+  transition: 0.2s;
+}
+
+.my-team-page .search-box:focus-within {
+  border-color: #d69a35;
+  box-shadow: 0 0 0 3px rgba(214, 154, 53, 0.1);
+}
+
+.my-team-page .search-box input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #f8fafc;
+  font-size: 13px;
+}
+
+.my-team-page .search-box input::placeholder {
+  color: #64748b;
+}
+
+.my-team-page .report-filters select {
+  height: 44px;
+  min-width: 140px;
+  padding: 0 14px;
+  border: 1px solid #2b3b52;
+  border-radius: 9px;
+  outline: none;
+  background: #0c1625;
+  color: #e2e8f0;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.my-team-page .report-filters select:focus {
+  border-color: #d69a35;
+}
+
+/* Table */
+
+.my-team-page .table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid #26364b;
+  border-radius: 11px;
+}
+
+.my-team-page .data-table {
+  width: 100%;
+  min-width: 750px;
+  border-collapse: collapse;
+}
+
+.my-team-page .data-table thead {
+  background: #1b2a3e;
+}
+
+.my-team-page .data-table th {
+  padding: 15px 17px;
+  color: #e5ae48;
+  font-size: 12px;
+  font-weight: 700;
+  text-align: left;
+  white-space: nowrap;
+  border-bottom: 1px solid #34445a;
+}
+
+.my-team-page .data-table td {
+  padding: 15px 17px;
+  color: #cbd5e1;
+  font-size: 13px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.055);
+  white-space: nowrap;
+}
+
+.my-team-page .data-table tbody tr {
+  transition: 0.2s;
+}
+
+.my-team-page .data-table tbody tr:hover {
+  background: rgba(214, 154, 53, 0.055);
+}
+
+.my-team-page .data-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* Level Badge */
+
+.my-team-page .team-level {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 70px;
+  padding: 6px 11px;
+  border: 1px solid rgba(214, 154, 53, 0.2);
+  border-radius: 7px;
+  background: rgba(214, 154, 53, 0.12);
+  color: #f5bd55;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+/* Status */
+
+.my-team-page .team-status {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 75px;
+  padding: 6px 12px;
+  border-radius: 30px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.my-team-page .team-status.active {
+  color: #4ade80;
+  background: rgba(34, 197, 94, 0.12);
+  border: 1px solid rgba(34, 197, 94, 0.2);
+}
+
+.my-team-page .team-status.inactive {
+  color: #fbbf24;
+  background: rgba(245, 158, 11, 0.12);
+  border: 1px solid rgba(245, 158, 11, 0.2);
+}
+
+/* Empty State */
+
+.my-team-page .empty-table {
+  text-align: center;
+  padding: 45px 20px !important;
+  color: #94a3b8 !important;
+}
+
+.my-team-page .empty-table svg {
+  color: #d69a35;
+  margin-bottom: 10px;
+}
+
+.my-team-page .empty-table p {
+  color: #94a3b8;
+}
+
+/* Error */
+
+.my-team-page .team-error {
+  padding: 13px 16px;
+  margin-bottom: 18px;
+  border: 1px solid rgba(239, 68, 68, 0.25);
+  border-radius: 9px;
+  background: rgba(239, 68, 68, 0.1);
+  color: #f87171;
+  font-size: 13px;
+}
+
+/* Footer */
+
+.my-team-page .dashboard-footer {
+  color: #64748b;
+  text-align: center;
+  padding: 20px 10px;
+  font-size: 12px;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .my-team-page .content-card {
+    padding: 17px;
+  }
+
+  .my-team-page .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 520px) {
+  .my-team-page .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .my-team-page .welcome-section h1 {
+    font-size: 23px;
+  }
+
+  .my-team-page .team-refresh-btn {
+    width: 100%;
+  }
+
+  .my-team-page .report-filters {
+    flex-direction: column;
+  }
+
+  .my-team-page .report-filters > * {
+    width: 100%;
+  }
+
+  .my-team-page .content-card {
+    padding: 13px;
+  }
+}

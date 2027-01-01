@@ -1,0 +1,350 @@
+.direct-income-page {
+  padding: 25px;
+  color: #e5e7eb;
+}
+
+.direct-income-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.direct-income-eyebrow {
+  color: #f59e0b;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.direct-income-header h1 {
+  margin: 7px 0;
+  color: #fff;
+  font-size: 27px;
+}
+
+.direct-income-header p {
+  margin: 0;
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.direct-income-refresh {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 11px 18px;
+  background: #f59e0b;
+  color: #111827;
+  border: none;
+  border-radius: 9px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.direct-income-refresh:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.spinning {
+  animation: directIncomeSpin 1s linear infinite;
+}
+
+@keyframes directIncomeSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.direct-income-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 18px 20px;
+  margin-bottom: 23px;
+  background: linear-gradient(120deg, #172b25, #17212c);
+  border: 1px solid #28513e;
+  border-radius: 13px;
+}
+
+.direct-income-info-icon {
+  width: 45px;
+  height: 45px;
+  display: grid;
+  place-items: center;
+  background: #244b36;
+  color: #4ade80;
+  border-radius: 11px;
+  flex-shrink: 0;
+}
+
+.direct-income-info strong {
+  color: #4ade80;
+  font-size: 15px;
+}
+
+.direct-income-info p {
+  margin: 5px 0 0;
+  color: #a7b4c5;
+  font-size: 13px;
+}
+
+.direct-income-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 17px;
+  margin-bottom: 25px;
+}
+
+.direct-income-stat-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 21px 17px;
+  background: #17212d;
+  border: 1px solid #293747;
+  border-radius: 13px;
+  min-width: 0;
+}
+
+.direct-income-stat-icon {
+  width: 46px;
+  height: 46px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  flex-shrink: 0;
+}
+
+.direct-income-stat-icon.green {
+  color: #4ade80;
+  background: #183b2c;
+}
+
+.direct-income-stat-icon.blue {
+  color: #60a5fa;
+  background: #1c3552;
+}
+
+.direct-income-stat-icon.purple {
+  color: #c084fc;
+  background: #38244d;
+}
+
+.direct-income-stat-icon.orange {
+  color: #fbbf24;
+  background: #49351b;
+}
+
+.direct-income-stat-card span {
+  display: block;
+  color: #94a3b8;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+
+.direct-income-stat-card h2 {
+  margin: 9px 0 5px;
+  color: #fff;
+  font-size: 21px;
+  overflow-wrap: anywhere;
+}
+
+.direct-income-stat-card p {
+  margin: 0;
+  color: #8493a5;
+  font-size: 11px;
+}
+
+.direct-income-table-card {
+  background: #17212d;
+  border: 1px solid #293747;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.direct-income-table-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 22px;
+  border-bottom: 1px solid #293747;
+}
+
+.direct-income-table-header h2 {
+  margin: 0;
+  color: #fff;
+  font-size: 18px;
+}
+
+.direct-income-table-header p {
+  margin: 6px 0 0;
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+.direct-income-count {
+  padding: 7px 12px;
+  background: #293747;
+  border-radius: 7px;
+  color: #fbbf24;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.direct-income-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.direct-income-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 950px;
+}
+
+.direct-income-table th {
+  padding: 15px;
+  background: #111b27;
+  color: #94a3b8;
+  font-size: 10px;
+  text-align: left;
+  letter-spacing: 0.7px;
+  white-space: nowrap;
+}
+
+.direct-income-table td {
+  padding: 16px 15px;
+  border-bottom: 1px solid #293747;
+  color: #dbe3ed;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.direct-income-table tbody tr:hover {
+  background: #1c2937;
+}
+
+.direct-income-date {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #aebdce;
+}
+
+.direct-income-member {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.direct-income-member strong {
+  color: #fff;
+}
+
+.direct-income-member span {
+  color: #94a3b8;
+  font-size: 11px;
+}
+
+.direct-income-id {
+  color: #fbbf24;
+  font-family: monospace;
+}
+
+.direct-income-amount {
+  color: #4ade80 !important;
+  font-weight: 800;
+}
+
+.direct-income-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  border-radius: 20px;
+  text-transform: capitalize;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.direct-income-status.credited {
+  color: #4ade80;
+  background: #183b2c;
+}
+
+.direct-income-status.reversed {
+  color: #f87171;
+  background: #482328;
+}
+
+.direct-income-empty {
+  min-height: 230px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 30px;
+  color: #94a3b8;
+  text-align: center;
+}
+
+.direct-income-empty h3 {
+  margin: 5px 0 0;
+  color: #fff;
+}
+
+.direct-income-empty p {
+  max-width: 420px;
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.direct-income-error {
+  margin: 15px;
+  padding: 13px;
+  color: #fca5a5;
+  background: #451f28;
+  border: 1px solid #7f2937;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+@media (max-width: 1100px) {
+  .direct-income-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .direct-income-page {
+    padding: 15px;
+  }
+
+  .direct-income-header {
+    align-items: flex-start;
+  }
+
+  .direct-income-header h1 {
+    font-size: 23px;
+  }
+
+  .direct-income-refresh {
+    padding: 10px;
+    font-size: 12px;
+  }
+
+  .direct-income-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .direct-income-table-header {
+    padding: 16px;
+  }
+}

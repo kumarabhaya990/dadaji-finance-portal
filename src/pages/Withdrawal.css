@@ -1,0 +1,449 @@
+.withdrawal-page {
+  padding-bottom: 30px;
+}
+
+.withdrawal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.withdrawal-refresh-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border: 1px solid #d6a84b;
+  border-radius: 8px;
+  background: transparent;
+  color: #d6a84b;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.withdrawal-refresh-btn:hover {
+  background: #d6a84b;
+  color: #111827;
+}
+
+.withdrawal-refresh-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.withdrawal-stats {
+  margin-top: 20px;
+  margin-bottom: 22px;
+}
+
+.withdrawal-stats .stat-card {
+  min-width: 0;
+}
+
+.withdrawal-stats .stat-card h2 {
+  overflow-wrap: anywhere;
+}
+
+.withdrawal-content-card,
+.withdrawal-history-card,
+.withdrawal-guidelines {
+  margin-bottom: 22px;
+}
+
+.withdrawal-form {
+  padding-top: 10px;
+}
+
+.withdrawal-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.withdrawal-form .form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+
+.withdrawal-form .form-group label {
+  color: #e5e7eb;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.withdrawal-form .form-group input,
+.withdrawal-form .form-group select {
+  width: 100%;
+  min-height: 45px;
+  box-sizing: border-box;
+  padding: 11px 13px;
+  border: 1px solid #374151;
+  border-radius: 8px;
+  outline: none;
+  background: #111827;
+  color: #f9fafb;
+  font-family: inherit;
+  font-size: 13px;
+  transition: 0.2s ease;
+}
+
+.withdrawal-form .form-group input:focus,
+.withdrawal-form .form-group select:focus {
+  border-color: #d6a84b;
+  box-shadow: 0 0 0 3px rgba(214, 168, 75, 0.1);
+}
+
+.withdrawal-form .form-group input::placeholder {
+  color: #6b7280;
+}
+
+.withdrawal-form .form-group small {
+  color: #9ca3af;
+  font-size: 11px;
+}
+
+.withdrawal-form .full-width {
+  grid-column: 1 / -1;
+}
+
+.withdrawal-submit-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 46px;
+  padding: 12px 20px;
+  margin-top: 22px;
+  border: 1px solid #d6a84b;
+  border-radius: 8px;
+  background: #d6a84b;
+  color: #111827;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.withdrawal-submit-btn:hover {
+  background: #e9bd64;
+  border-color: #e9bd64;
+  transform: translateY(-1px);
+}
+
+.withdrawal-submit-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.withdrawal-alert {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 13px 16px;
+  margin: 16px 0;
+  border-radius: 9px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.withdrawal-alert svg {
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.withdrawal-alert.error {
+  border: 1px solid #7f1d1d;
+  background: rgba(127, 29, 29, 0.18);
+  color: #fca5a5;
+}
+
+.withdrawal-alert.success {
+  border: 1px solid #166534;
+  background: rgba(22, 101, 52, 0.18);
+  color: #86efac;
+}
+
+.withdrawal-pending-notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  padding: 17px;
+  border: 1px solid rgba(214, 168, 75, 0.35);
+  border-radius: 9px;
+  background: rgba(214, 168, 75, 0.08);
+  color: #e9bd64;
+}
+
+.withdrawal-pending-notice svg {
+  flex-shrink: 0;
+}
+
+.withdrawal-pending-notice strong {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 13px;
+}
+
+.withdrawal-pending-notice p {
+  margin: 0;
+  color: #cbd5e1;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.withdrawal-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.withdrawal-table {
+  width: 100%;
+  min-width: 850px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.withdrawal-table th {
+  padding: 14px 15px;
+  background: rgba(214, 168, 75, 0.08);
+  border-bottom: 1px solid #374151;
+  color: #d6a84b;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.withdrawal-table td {
+  padding: 15px;
+  border-bottom: 1px solid #273449;
+  color: #d1d5db;
+  font-size: 12px;
+  vertical-align: middle;
+}
+
+.withdrawal-table tbody tr:hover {
+  background: rgba(255, 255, 255, 0.025);
+}
+
+.withdrawal-table td strong {
+  display: block;
+  color: #f3f4f6;
+  font-size: 12px;
+}
+
+.withdrawal-table td small {
+  display: block;
+  margin-top: 5px;
+  color: #9ca3af;
+  font-size: 11px;
+}
+
+.withdrawal-table-amount {
+  color: #e9bd64 !important;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.withdrawal-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.withdrawal-status.pending {
+  border: 1px solid rgba(245, 158, 11, 0.25);
+  background: rgba(245, 158, 11, 0.12);
+  color: #fcd34d;
+}
+
+.withdrawal-status.approved {
+  border: 1px solid rgba(34, 197, 94, 0.25);
+  background: rgba(34, 197, 94, 0.12);
+  color: #86efac;
+}
+
+.withdrawal-status.rejected {
+  border: 1px solid rgba(239, 68, 68, 0.25);
+  background: rgba(239, 68, 68, 0.12);
+  color: #fca5a5;
+}
+
+.withdrawal-empty {
+  padding: 40px 20px;
+  text-align: center;
+  color: #9ca3af;
+}
+
+.withdrawal-empty svg {
+  margin-bottom: 12px;
+  color: #d6a84b;
+}
+
+.withdrawal-empty h3 {
+  margin: 0 0 7px;
+  color: #f3f4f6;
+  font-size: 16px;
+}
+
+.withdrawal-empty p {
+  margin: 0;
+  font-size: 13px;
+}
+
+.withdrawal-guidelines .guideline-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding-top: 8px;
+}
+
+.withdrawal-guidelines .guideline-list p {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  margin: 0;
+  color: #cbd5e1;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.withdrawal-guidelines .guideline-list svg {
+  flex-shrink: 0;
+  color: #d6a84b;
+}
+
+.withdrawal-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 300px;
+  gap: 13px;
+  color: #d6a84b;
+}
+
+.withdrawal-loading p {
+  color: #cbd5e1;
+  font-size: 13px;
+}
+
+.withdrawal-spin {
+  animation: withdrawal-spin-animation 1s linear infinite;
+}
+
+@keyframes withdrawal-spin-animation {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 768px) {
+  .withdrawal-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .withdrawal-form .full-width {
+    grid-column: auto;
+  }
+
+  .withdrawal-submit-btn {
+    width: 100%;
+  }
+
+  .withdrawal-header {
+    align-items: flex-start;
+  }
+
+  .withdrawal-refresh-btn {
+    padding: 9px 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .withdrawal-page {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .withdrawal-stats .stat-card h2 {
+    font-size: 19px;
+  }
+
+  .withdrawal-alert {
+    font-size: 12px;
+  }
+
+  .withdrawal-guidelines .guideline-list p {
+    align-items: flex-start;
+    font-size: 12px;
+  }
+}
+/* Withdrawal Header Subtitle Fix */
+.withdrawal-page .withdrawal-header {
+  display: flex !important;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  flex-wrap: wrap;
+  min-height: auto !important;
+  height: auto !important;
+  padding-bottom: 20px;
+}
+
+.withdrawal-page .withdrawal-header > div {
+  display: flex !important;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  min-width: 0;
+}
+
+.withdrawal-page .withdrawal-header h1 {
+  display: block !important;
+  margin: 0 !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+
+.withdrawal-page .withdrawal-header p {
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  color: #cbd5e1 !important;
+  font-size: 14px !important;
+  line-height: 1.6;
+  margin: 0 !important;
+  position: relative;
+  z-index: 2;
+}
+/* Member Dashboard Page Heading Visibility Fix */
+.dashboard-body .welcome-section h1 {
+  color: #f8fafc !important;
+  -webkit-text-fill-color: #f8fafc !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  display: block !important;
+  font-weight: 700 !important;
+}
+
+.dashboard-body .welcome-section p {
+  color: #cbd5e1 !important;
+  -webkit-text-fill-color: #cbd5e1 !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  display: block !important;
+}

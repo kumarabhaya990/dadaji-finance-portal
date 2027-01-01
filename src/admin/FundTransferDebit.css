@@ -1,0 +1,540 @@
+.fund-transfer-page {
+  width: 100%;
+  padding: 24px;
+  color: #f1f5f9;
+}
+
+.fund-transfer-page .page-header {
+  margin-bottom: 24px;
+}
+
+.fund-transfer-page .page-header h2 {
+  font-size: 25px;
+  font-weight: 750;
+  color: #f8fafc;
+  margin: 0 0 7px;
+}
+
+.fund-transfer-page .page-header p {
+  color: #94a3b8;
+  font-size: 14px;
+  margin: 0;
+}
+
+.fund-transfer-card,
+.fund-transfer-history-card {
+  background: #111c2d;
+  border: 1px solid #26364d;
+  border-radius: 14px;
+  padding: 23px;
+  margin-bottom: 22px;
+}
+
+.fund-transfer-section-heading {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-bottom: 22px;
+}
+
+.fund-transfer-heading-icon {
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  background: rgba(245, 158, 11, 0.12);
+  color: #fbbf24;
+  border-radius: 11px;
+}
+
+.fund-transfer-section-heading h3,
+.fund-transfer-history-heading h3 {
+  margin: 0 0 5px;
+  font-size: 17px;
+  color: #f8fafc;
+}
+
+.fund-transfer-section-heading p {
+  margin: 0;
+  font-size: 13px;
+  color: #94a3b8;
+}
+
+.fund-transfer-search {
+  display: flex;
+  gap: 12px;
+}
+
+.fund-transfer-search input,
+.fund-transfer-field input {
+  width: 100%;
+  min-width: 0;
+  height: 46px;
+  background: #0b1422;
+  border: 1px solid #34445c;
+  border-radius: 9px;
+  padding: 0 14px;
+  color: #f8fafc;
+  outline: none;
+  font-size: 14px;
+}
+
+.fund-transfer-search input:focus,
+.fund-transfer-field input:focus {
+  border-color: #f59e0b;
+}
+
+.fund-transfer-search button,
+.fund-transfer-submit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 46px;
+  padding: 0 20px;
+  border: none;
+  border-radius: 9px;
+  background: #f59e0b;
+  color: #111827;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.fund-transfer-search button:disabled,
+.fund-transfer-submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.fund-transfer-member-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: #111c2d;
+  border: 1px solid #26364d;
+  border-radius: 14px;
+  padding: 20px;
+  margin-bottom: 18px;
+}
+
+.fund-transfer-member-icon {
+  width: 52px;
+  height: 52px;
+  display: grid;
+  place-items: center;
+  background: rgba(245, 158, 11, 0.13);
+  color: #fbbf24;
+  border-radius: 50%;
+}
+
+.fund-transfer-member-info {
+  flex: 1;
+}
+
+.fund-transfer-member-info h3 {
+  margin: 0 0 7px;
+  color: #f8fafc;
+  font-size: 17px;
+}
+
+.fund-transfer-member-info p {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 4px 0;
+  font-size: 13px;
+  color: #94a3b8;
+}
+
+.fund-transfer-member-badge {
+  padding: 7px 11px;
+  background: rgba(34, 197, 94, 0.12);
+  color: #4ade80;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+
+.fund-transfer-balance-card {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  padding: 23px;
+  margin-bottom: 22px;
+  background: linear-gradient(120deg, #172b40, #172a30);
+  border: 1px solid #34505a;
+  border-radius: 14px;
+}
+
+.fund-transfer-balance-icon {
+  width: 54px;
+  height: 54px;
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+  color: #fbbf24;
+  background: rgba(245, 158, 11, 0.13);
+}
+
+.fund-transfer-balance-card > div:nth-child(2) {
+  flex: 1;
+}
+
+.fund-transfer-balance-card span {
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.fund-transfer-balance-card h2 {
+  margin: 6px 0;
+  color: #fbbf24;
+  font-size: 27px;
+}
+
+.fund-transfer-balance-card p {
+  margin: 0;
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+.fund-transfer-balance-card > button {
+  width: 40px;
+  height: 40px;
+  border: 1px solid #40536a;
+  border-radius: 9px;
+  color: #fbbf24;
+  background: #0b1422;
+  cursor: pointer;
+}
+
+.fund-transfer-type-selector {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin-bottom: 23px;
+}
+
+.fund-transfer-type-selector button {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 17px;
+  text-align: left;
+  background: #0b1422;
+  border: 1px solid #34445c;
+  border-radius: 11px;
+  color: #94a3b8;
+  cursor: pointer;
+}
+
+.fund-transfer-type-selector button strong,
+.fund-transfer-type-selector button small {
+  display: block;
+}
+
+.fund-transfer-type-selector button strong {
+  color: #f8fafc;
+  font-size: 15px;
+  margin-bottom: 5px;
+}
+
+.fund-transfer-type-selector button small {
+  font-size: 11px;
+}
+
+.fund-transfer-type-selector button.active.credit {
+  border-color: #22c55e;
+  background: rgba(34, 197, 94, 0.09);
+  color: #4ade80;
+}
+
+.fund-transfer-type-selector button.active.debit {
+  border-color: #ef4444;
+  background: rgba(239, 68, 68, 0.09);
+  color: #f87171;
+}
+
+.fund-transfer-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.fund-transfer-field label {
+  display: block;
+  color: #cbd5e1;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 9px;
+}
+
+.fund-transfer-amount-input,
+.fund-transfer-note-input {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.fund-transfer-amount-input > svg,
+.fund-transfer-note-input > svg {
+  position: absolute;
+  left: 13px;
+  color: #fbbf24;
+}
+
+.fund-transfer-amount-input input,
+.fund-transfer-note-input input {
+  padding-left: 42px;
+}
+
+.fund-transfer-preview {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  padding: 18px;
+  background: #0b1422;
+  border: 1px solid #34445c;
+  border-radius: 11px;
+}
+
+.fund-transfer-preview div {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.fund-transfer-preview span {
+  color: #94a3b8;
+  font-size: 11px;
+}
+
+.fund-transfer-preview strong {
+  color: #f8fafc;
+  font-size: 15px;
+}
+
+.fund-transfer-preview.credit div:nth-child(2) strong {
+  color: #4ade80;
+}
+
+.fund-transfer-preview.debit div:nth-child(2) strong {
+  color: #f87171;
+}
+
+.fund-transfer-submit {
+  width: 100%;
+  min-height: 49px;
+  font-size: 14px;
+}
+
+.fund-transfer-submit.credit {
+  background: #22c55e;
+  color: #052e16;
+}
+
+.fund-transfer-submit.debit {
+  background: #ef4444;
+  color: white;
+}
+
+.fund-transfer-message {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 17px;
+  margin-bottom: 18px;
+  border-radius: 10px;
+  font-size: 13px;
+}
+
+.fund-transfer-message.success {
+  color: #4ade80;
+  background: rgba(34, 197, 94, 0.1);
+  border: 1px solid rgba(34, 197, 94, 0.25);
+}
+
+.fund-transfer-message.error {
+  color: #f87171;
+  background: rgba(239, 68, 68, 0.1);
+  border: 1px solid rgba(239, 68, 68, 0.25);
+}
+
+.fund-transfer-history-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.fund-transfer-history-heading > div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #fbbf24;
+}
+
+.fund-transfer-history-heading span {
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+.fund-transfer-history-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.fund-transfer-history-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 17px 5px;
+  border-bottom: 1px solid #26364d;
+}
+
+.fund-transfer-history-item:last-child {
+  border-bottom: none;
+}
+
+.fund-transfer-history-icon {
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  border-radius: 11px;
+}
+
+.fund-transfer-history-icon.credit {
+  color: #4ade80;
+  background: rgba(34, 197, 94, 0.12);
+}
+
+.fund-transfer-history-icon.debit {
+  color: #f87171;
+  background: rgba(239, 68, 68, 0.12);
+}
+
+.fund-transfer-history-details {
+  flex: 1;
+  min-width: 0;
+}
+
+.fund-transfer-history-details h4 {
+  margin: 0 0 5px;
+  color: #f8fafc;
+  font-size: 13px;
+}
+
+.fund-transfer-history-details p {
+  margin: 0 0 6px;
+  color: #94a3b8;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+.fund-transfer-history-details span {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #64748b;
+  font-size: 11px;
+}
+
+.fund-transfer-history-amount {
+  text-align: right;
+}
+
+.fund-transfer-history-amount strong {
+  display: block;
+  font-size: 14px;
+}
+
+.fund-transfer-history-amount.credit strong {
+  color: #4ade80;
+}
+
+.fund-transfer-history-amount.debit strong {
+  color: #f87171;
+}
+
+.fund-transfer-history-amount span {
+  display: block;
+  margin-top: 5px;
+  color: #94a3b8;
+  font-size: 11px;
+}
+
+.fund-transfer-empty {
+  text-align: center;
+  padding: 38px 15px;
+  color: #64748b;
+}
+
+.fund-transfer-empty h4 {
+  margin: 12px 0 6px;
+  color: #cbd5e1;
+}
+
+.fund-transfer-empty p {
+  margin: 0;
+  font-size: 13px;
+}
+
+.fund-transfer-spin {
+  animation: fund-transfer-rotate 1s linear infinite;
+}
+
+@keyframes fund-transfer-rotate {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 700px) {
+  .fund-transfer-page {
+    padding: 14px;
+  }
+
+  .fund-transfer-card,
+  .fund-transfer-history-card {
+    padding: 16px;
+  }
+
+  .fund-transfer-search {
+    flex-direction: column;
+  }
+
+  .fund-transfer-search button {
+    width: 100%;
+  }
+
+  .fund-transfer-member-card {
+    flex-wrap: wrap;
+  }
+
+  .fund-transfer-member-badge {
+    margin-left: 65px;
+  }
+
+  .fund-transfer-type-selector {
+    grid-template-columns: 1fr;
+  }
+
+  .fund-transfer-preview {
+    grid-template-columns: 1fr;
+  }
+
+  .fund-transfer-balance-card h2 {
+    font-size: 22px;
+  }
+
+  .fund-transfer-history-item {
+    gap: 9px;
+  }
+
+  .fund-transfer-history-amount strong {
+    font-size: 12px;
+  }
+}

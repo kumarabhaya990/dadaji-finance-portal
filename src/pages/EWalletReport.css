@@ -1,0 +1,402 @@
+.ewallet-report-page {
+  width: 100%;
+  min-width: 0;
+}
+
+.ewallet-report-page .welcome-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+}
+
+.ewallet-refresh,
+.ewallet-export {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 17px;
+  border: none;
+  border-radius: 9px;
+  background: #f59e0b;
+  color: #111827;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.ewallet-refresh:hover,
+.ewallet-export:hover {
+  background: #fbbf24;
+  transform: translateY(-1px);
+}
+
+.ewallet-refresh:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.ewallet-spin {
+  animation: ewalletRotate 1s linear infinite;
+}
+
+@keyframes ewalletRotate {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.ewallet-message {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 16px;
+  margin-bottom: 20px;
+  border: 1px solid rgba(239, 68, 68, 0.3);
+  border-radius: 10px;
+  background: rgba(239, 68, 68, 0.1);
+  color: #fca5a5;
+  overflow-wrap: anywhere;
+}
+
+.ewallet-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.ewallet-stat-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  min-width: 0;
+  padding: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 14px;
+  background: #171c25;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.12);
+}
+
+.ewallet-stat-icon {
+  width: 48px;
+  height: 48px;
+  min-width: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+}
+
+.ewallet-stat-icon.wallet {
+  background: rgba(245, 158, 11, 0.15);
+  color: #fbbf24;
+}
+
+.ewallet-stat-icon.credit {
+  background: rgba(34, 197, 94, 0.15);
+  color: #4ade80;
+}
+
+.ewallet-stat-icon.debit {
+  background: rgba(239, 68, 68, 0.15);
+  color: #f87171;
+}
+
+.ewallet-stat-icon.transactions {
+  background: rgba(59, 130, 246, 0.15);
+  color: #60a5fa;
+}
+
+.ewallet-stat-card p {
+  margin: 0 0 8px;
+  color: #a1a1aa;
+  font-size: 13px;
+}
+
+.ewallet-stat-card h2 {
+  margin: 0;
+  color: #f8fafc;
+  font-size: 21px;
+  font-weight: 750;
+  overflow-wrap: anywhere;
+}
+
+.ewallet-filter-card {
+  padding: 22px;
+  min-width: 0;
+}
+
+.ewallet-filter-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 22px;
+}
+
+.ewallet-filter-heading h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  color: #f8fafc;
+  font-size: 19px;
+}
+
+.ewallet-export {
+  background: #f59e0b;
+}
+
+.ewallet-filter-grid {
+  display: grid;
+  grid-template-columns: minmax(180px, 2fr) repeat(3, minmax(130px, 1fr)) auto;
+  gap: 12px;
+  align-items: center;
+}
+
+.ewallet-search,
+.ewallet-date-input {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-width: 0;
+  padding: 0 12px;
+  height: 43px;
+  border: 1px solid #374151;
+  border-radius: 8px;
+  background: #111827;
+  color: #9ca3af;
+}
+
+.ewallet-search input,
+.ewallet-date-input input {
+  width: 100%;
+  min-width: 0;
+  height: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #f9fafb;
+  font-size: 13px;
+}
+
+.ewallet-search input::placeholder {
+  color: #9ca3af;
+}
+
+.ewallet-filter-grid select {
+  width: 100%;
+  height: 43px;
+  padding: 0 10px;
+  border: 1px solid #374151;
+  border-radius: 8px;
+  outline: none;
+  background: #111827;
+  color: #f9fafb;
+}
+
+.ewallet-date-input input::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+  filter: invert(1);
+}
+
+.ewallet-clear {
+  height: 43px;
+  padding: 0 15px;
+  border: 1px solid #4b5563;
+  border-radius: 8px;
+  background: transparent;
+  color: #d1d5db;
+  cursor: pointer;
+}
+
+.ewallet-clear:hover {
+  border-color: #f59e0b;
+  color: #fbbf24;
+}
+
+.ewallet-result-count {
+  margin: 20px 0 13px;
+  color: #9ca3af;
+  font-size: 13px;
+}
+
+.ewallet-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid #293241;
+  border-radius: 10px;
+}
+
+.ewallet-table {
+  width: 100%;
+  min-width: 750px;
+  border-collapse: collapse;
+}
+
+.ewallet-table th {
+  padding: 15px;
+  background: #111827;
+  color: #9ca3af;
+  font-size: 12px;
+  font-weight: 700;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.ewallet-table td {
+  padding: 15px;
+  border-top: 1px solid #293241;
+  color: #d1d5db;
+  font-size: 13px;
+}
+
+.ewallet-table tbody tr:hover {
+  background: rgba(255, 255, 255, 0.025);
+}
+
+.ewallet-type-cell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.ewallet-type-cell strong {
+  display: block;
+  color: #f9fafb;
+  font-size: 12px;
+}
+
+.ewallet-type-cell small {
+  display: block;
+  margin-top: 4px;
+  color: #9ca3af;
+  font-size: 11px;
+}
+
+.credit-icon,
+.debit-icon {
+  width: 35px;
+  height: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9px;
+}
+
+.credit-icon {
+  background: rgba(34, 197, 94, 0.13);
+  color: #4ade80;
+}
+
+.debit-icon {
+  background: rgba(239, 68, 68, 0.13);
+  color: #f87171;
+}
+
+.credit-amount {
+  color: #4ade80;
+  white-space: nowrap;
+}
+
+.debit-amount {
+  color: #f87171;
+  white-space: nowrap;
+}
+
+.ewallet-status {
+  display: inline-flex;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.ewallet-status.credit {
+  background: rgba(34, 197, 94, 0.13);
+  color: #4ade80;
+}
+
+.ewallet-status.debit {
+  background: rgba(239, 68, 68, 0.13);
+  color: #f87171;
+}
+
+.ewallet-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 230px;
+  gap: 10px;
+  color: #9ca3af;
+  text-align: center;
+}
+
+.ewallet-empty h3 {
+  margin: 5px 0 0;
+  color: #f9fafb;
+}
+
+.ewallet-empty p {
+  margin: 0;
+  font-size: 13px;
+}
+
+@media (max-width: 1100px) {
+  .ewallet-stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .ewallet-filter-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .ewallet-search {
+    grid-column: span 2;
+  }
+}
+
+@media (max-width: 600px) {
+  .ewallet-stats-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .ewallet-stat-card {
+    padding: 17px;
+  }
+
+  .ewallet-filter-card {
+    padding: 15px;
+  }
+
+  .ewallet-filter-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ewallet-search {
+    grid-column: auto;
+  }
+
+  .ewallet-filter-heading {
+    align-items: flex-start;
+  }
+
+  .ewallet-export {
+    width: 100%;
+  }
+
+  .ewallet-report-page .welcome-section {
+    align-items: flex-start;
+  }
+
+  .ewallet-refresh {
+    width: 100%;
+  }
+}
